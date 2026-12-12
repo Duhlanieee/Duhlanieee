@@ -6,8 +6,7 @@
 <p align="center">Online Model & Graphic Designer | Bachelor's in East Asian Studies | 日本語を勉強している </p>
 
 <p align="center">
-  <strong><a href="https://duhlanieee.github.io">Website</a></strong> |
-  <strong><a href="https://discord.com/users/433765912395382804">Discord</a></strong> 
+  <strong><a href="https://delakou.com">Website</a></strong>
 </p>
 
 <!--
